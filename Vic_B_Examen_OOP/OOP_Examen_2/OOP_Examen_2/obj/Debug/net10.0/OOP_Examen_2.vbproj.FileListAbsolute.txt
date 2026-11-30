@@ -1,0 +1,15 @@
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\bin\Debug\net10.0\OOP_Examen_2.exe
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\bin\Debug\net10.0\OOP_Examen_2.deps.json
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\bin\Debug\net10.0\OOP_Examen_2.runtimeconfig.json
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\bin\Debug\net10.0\OOP_Examen_2.dll
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\bin\Debug\net10.0\OOP_Examen_2.pdb
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.AssemblyInfoInputs.cache
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.AssemblyInfo.vb
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.vbproj.CoreCompileInputs.cache
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.dll
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\refint\OOP_Examen_2.dll
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.pdb
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Examen_2.genruntimeconfig.cache
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\ref\OOP_Examen_2.dll
+C:\Users\Vic\source\Examen\OOP_Examen_2\OOP_Examen_2\obj\Debug\net10.0\OOP_Exam.22ABE1D7.Up2Date
